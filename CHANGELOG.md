@@ -1,5 +1,17 @@
 # swagger-typescript-api
 
+## 14.0.0
+
+### Major Changes
+
+- [#1860](https://github.com/acacode/swagger-typescript-api/pull/1860) [`258bb83`](https://github.com/acacode/swagger-typescript-api/commit/258bb8344572f5231bca236aed1c2e92019572a1) Thanks [@smorimoto](https://github.com/smorimoto)! - The generator now requires Node.js 22.19 or later in the 22.x series, 24.x, or 26 and later. This requirement applies to the CLI and library that generate the client.
+  
+  Regenerate clients and check imports that use names containing ordinal numbers or non-Latin characters. For example, `foo1stName` now generates `Foo1stName` instead of `Foo1StName`. Cross-file schema aliases can now reference the target type directly, and short union types may appear on one line.
+
+### Patch Changes
+
+- [#1856](https://github.com/acacode/swagger-typescript-api/pull/1856) [`fda9682`](https://github.com/acacode/swagger-typescript-api/commit/fda9682de3153227c815497dbc339a915d40c446) Thanks [@Sujeeth-Pasham](https://github.com/Sujeeth-Pasham)! - Use the configured schema when `--path` is omitted.
+
 ## 13.15.0
 
 ### Minor Changes
